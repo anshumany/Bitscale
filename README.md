@@ -1,36 +1,129 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Bitscale Dashboard UI – Assignment  
+A fully responsive, polished, production-ready dashboard UI built with **Next.js 16**, **TailwindCSS v4**, and deployed on **Netlify**.
 
-## Getting Started
+This project replicates the Figma reference provided in the assignment and introduces additional UX/UI improvements such as dark mode support, animated modals, collapsible sidebar, skeleton loaders, and motion polish.
 
-First, run the development server:
+---
 
+## ✨ Features
+
+### 🎨 UI/UX Enhancements
+- Responsive, modern dashboard layout  
+- Clean typography + polished spacing  
+- Smooth shadows, transitions, and micro-interactions  
+- Sticky topbar with glassmorphism effect  
+- Full light/dark theme using CSS variables  
+- Consistent design tokens for spacing, radius, shadows  
+
+### 🧭 Navigation & Layout
+- Collapsible animated sidebar  
+- Active/hover states  
+- Persistent sidebar state stored in localStorage  
+- Sticky top navigation bar  
+
+### 📁 Dashboard Grid
+- Table layout with real SaaS feel  
+- Hover highlighting  
+- Clickable action menu placeholder  
+- **Skeleton loading animation** for realistic UX  
+- Configurable row data  
+
+### 🔍 Advanced Search Modal
+- Multi-field filter panel  
+- Glassy animated modal (scale + fade-in)  
+- Sticky header inside modal  
+- CTA buttons ("Preview Results", "Save Search")  
+- Responsive layout with scroll handling  
+
+### 🌗 Theme Management
+- One-click dark/light mode toggle  
+- Dark mode with improved contrast  
+- Theme stored in localStorage  
+- Compatible with SSR hydration  
+
+### 👤 Avatar Support
+- Auto-loaded avatar using Dicebear API  
+- No broken image issues  
+- Crisp SVG avatar that works in both themes  
+
+### 📦 Technologies Used
+- **Next.js 16 (App Router + Turbopack)**  
+- **React 18**  
+- **Tailwind CSS v4**  
+- **Heroicons**  
+- **TypeScript**  
+- Netlify + Next.js plugin  
+
+---
+
+## 🛠️ Getting Started (Local Development)
+
+### 1️⃣ Clone the repository
 ```bash
+git clone https://github.com/anshumany/bitscale-dashboard.git
+cd bitscale-dashboard
+
+Install Dependencies and run development server
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The app will be available at: http://localhost.com
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌐 Deployment (Netlify)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This project uses a netlify.toml configuration file with the official Next.js Netlify plugin.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Deploy Steps:
 
-## Learn More
+Push the repo to GitHub
 
-To learn more about Next.js, take a look at the following resources:
+Open https://app.netlify.com
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Click "Add new site" → "Import from GitHub"
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Select the repo
 
-## Deploy on Vercel
+Confirm build settings:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Build command: npm run build
+Publish directory: .next
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+Netlify will automatically build & deploy the project.
+
+Project Structure:
+
+src/
+ ├── app/
+ │   ├── globals.css        # Tailwind v4 + design tokens + animations
+ │   ├── layout.tsx         # Root layout with hydration fixes
+ │   ├── page.tsx           # Homepage (Dashboard)
+ │
+ ├── components/
+ │   ├── Sidebar.tsx        # Animated collapsible sidebar
+ │   ├── Topbar.tsx         # Sticky top navigation + dark mode
+ │   ├── DashboardGrid.tsx  # Data table + skeleton loader
+ │   ├── FindPeopleModal.tsx# Search modal with glass effect
+ │
+ └── public/
+     ├── avatar.svg         # Optional local avatar
+     ├── empty-preview.svg  # Modal illustration
+
+## 💡 Improvements Added Beyond Figma
+
+Dark mode (full theme system)
+
+Collapsible sidebar with animation
+
+Skeleton loading states
+
+Glassy modal with smooth scale fade
+
+Animated search input
+
+Rounded elevation cards
+
+Layered shadows for more depth
+
+Motion polish across entire UI
+
+Better spacing, layout, typography, alignment
